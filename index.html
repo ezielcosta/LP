@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+        <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Deise Imobiliária — Menu</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css" />
+                <style>
+                    /* Fallback inline background (for debugging/cache override). Remove after verificação) */
+                    html, body {
+                        background-color: #f7fbff !important;
+                        background-image: radial-gradient(circle at 8% 12%, rgba(13,110,253,0.06), transparent 12%), radial-gradient(circle at 92% 88%, rgba(255,122,0,0.04), transparent 12%), linear-gradient(180deg, #fbfdff 0%, #ffffff 100%) !important;
+                        background-repeat: no-repeat !important;
+                        background-attachment: fixed !important;
+                    }
+                </style>
+    </head>
+    <body>
+        <header class="site-header" role="banner">
+            <div class="container header-grid">
+                <div class="brand">
+                    <a class="navbar-logo" href="/" aria-label="Home">
+                        <img class="logo-img" src="https://r.mobirisesite.com/2267548/assets/images/photo-1600596542815-ffad4c1539a9.jpeg" alt="Deise Imobiliária" />
+                    </a>
+                    <div class="brand-text">
+                        <div class="navbar-caption">Deise Imobiliária</div>
+                        <div class="navbar-subtitle">Consultoria Imobiliária</div>
+                    </div>
+                </div>
+
+                <nav id="main-navbar" class="header-nav" aria-label="Main navigation">
+                    <ul class="navbar-nav nav-dropdown">
+                        <li class="nav-item"><a class="nav-link" href="#">Lar</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#imoveis">Imóveis</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+
+                <div class="contact-ctas">
+                    <a class="contact-link phone" href="tel:+5511999999999" aria-label="Ligue para nós">
+                        <svg class="icon icon-phone" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                            <path d="M22 16.92v3a1 1 0 0 1-1.11 1 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 3.08 3.11 1 1 0 0 1 4.1 2h3a1 1 0 0 1 1 .75c.12.66.35 1.3.68 1.9a1 1 0 0 1-.24 1.09L8.7 7.7a16 16 0 0 0 6 6l1.96-1.14a1 1 0 0 1 1.09-.24c.6.33 1.24.56 1.9.68a1 1 0 0 1 .75 1V16.92z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span class="contact-text">(11) 99999-9999</span>
+                    </a>
+                    <a class="contact-link whatsapp" href="https://wa.me/5511999999999" target="_blank" rel="noopener" aria-label="Abrir WhatsApp">
+                        <svg class="icon icon-wa" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                            <path d="M20.52 3.48A11.91 11.91 0 0 0 12 1C6.48 1 2 5.48 2 11c0 1.93.52 3.77 1.5 5.34L2 23l6.8-1.4A11.93 11.93 0 0 0 12 23c5.52 0 10-4.48 10-10 0-1.78-.43-3.46-1.48-4.98z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M16.5 13.5c-.5-.25-1-.5-1.5-.3-.4.15-.8.7-1 .9-.2.2-.4.3-.8.1-.4-.2-1-.4-1.8-1.4-.6-.8-1-1.9-1.1-2.2-.1-.3.1-.5.3-.7.2-.2.5-.5.8-.8.3-.3.4-.5.6-.8.2-.3.1-.6 0-.8-.1-.2-1.5-3.6-2.1-4.8-.5-1-1.1-1.1-1.5-1.1-.4 0-.8 0-1.2 0-.4 0-1 .1-1.6 1.1-1.2 2-1 4.6 1.2 7.7 2.2 3 5 4.1 6.6 4.6 1.6.5 2.9.4 4 .2.7-.1 1.4-.6 1.6-1.3.2-.7.2-1.2.2-1.3 0-.1-.1-.2-.6-.5z" fill="currentColor" />
+                        </svg>
+                        <span class="contact-text">WhatsApp</span>
+                    </a>
+                    <a class="btn btn-primary cta-imm" href="#deixe-imovel">Deixe seu imóvel com a gente</a>
+                </div>
+
+                <button id="navbar-toggle" class="navbar-toggler" type="button" aria-expanded="false" aria-controls="navbarSupportedContent" aria-label="Alternar menu">
+                    <span class="sr-only">Abrir menu</span>
+                    <div class="hamburger" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero" aria-labelledby="hero-title">
+                <div class="hero-bg" role="img" aria-label="Imagem aérea da cidade"></div>
+                <div class="container hero-inner">
+                    <div class="hero-grid">
+                        <div class="hero-left">
+                            <h1 id="hero-title">Experiência local. Resultados reais.</h1>
+                            <p class="lead">Mais de 15 anos ajudando famílias e investidores — confiança, transparência e tradição no mercado local.</p>
+                        </div>
+
+                        <aside class="hero-right">
+                            <div class="search-card">
+                                <form class="search-bar" role="search" aria-label="Busca de imóveis" id="search-form">
+                                    <div class="inputs">
+                                        <select name="pretensao" aria-label="Pretensão">
+                                            <option value="comprar">Comprar</option>
+                                            <option value="alugar">Alugar</option>
+                                        </select>
+
+                                        <select name="tipo" aria-label="Tipo de imóvel">
+                                            <option value="">Todos os tipos</option>
+                                            <option value="apartamento">Apartamento</option>
+                                            <option value="casa">Casa</option>
+                                            <option value="comercial">Comercial</option>
+                                            <option value="terreno">Terreno</option>
+                                        </select>
+
+                                        <div class="search-input-wrap">
+                                            <input id="search-input" name="q" type="search" placeholder="Bairro, cidade ou condomínio" aria-label="Busca por bairro, cidade ou condomínio" autocomplete="off" />
+                                            <div id="suggestions" class="suggestions" role="listbox" aria-hidden="true"></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="actions">
+                                        <button type="button" class="btn btn-outline" id="btn-filtros">Filtros</button>
+                                        <button type="submit" class="btn btn-primary" id="btn-encontrar">Encontrar imóvel</button>
+                                    </div>
+                                </form>
+                                <div class="chips" aria-hidden="false">
+                                    <button class="chip">Centro</button>
+                                    <button class="chip">Praia</button>
+                                    <button class="chip">Código: #1234</button>
+                                    <button class="chip">Casas</button>
+                                </div>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+
+            <section id="imoveis" class="imoveis container" aria-labelledby="imoveis-title">
+                <h2 id="imoveis-title">Imóveis à venda</h2>
+
+                <div class="tabs" role="tablist" aria-label="Categorias de imóveis">
+                    <button id="tab-comerciais" class="tab active" data-target="comerciais" role="tab" aria-controls="comerciais" aria-selected="true" tabindex="0">Comerciais</button>
+                    <button id="tab-casas" class="tab" data-target="casas" role="tab" aria-controls="casas" aria-selected="false" tabindex="-1">Casas</button>
+                    <button id="tab-apartamentos" class="tab" data-target="apartamentos" role="tab" aria-controls="apartamentos" aria-selected="false" tabindex="-1">Apartamentos</button>
+                    <button id="tab-terrenos" class="tab" data-target="terrenos" role="tab" aria-controls="terrenos" aria-selected="false" tabindex="-1">Terrenos</button>
+                </div>
+
+                <div class="tab-panels">
+                    <div class="tab-panel active" id="comerciais" role="tabpanel" aria-labelledby="tab-comerciais">
+                        <div class="card-grid">
+                            <article class="card property" data-desc="Loja ampla no centro, 80m², excelente fluxo de pessoas." data-link="https://wa.me/5511999999999?text=Tenho%20interesse%20no%20im%C3%B3vel%201001">
+                                <img src="https://r.mobirisesite.com/2267548/assets/images/photo-1600596542815-ffad4c1539a9.jpeg" alt="Loja no centro" />
+                                <div class="card-body">
+                                    <h3>Loja central</h3>
+                                    <p class="muted">Centro — Código: 1001</p>
+                                    <div class="price">R$ 320.000</div>
+                                    <div class="card-cta"><button type="button" class="btn btn-outline">Ver detalhes</button></div>
+                                </div>
+                            </article>
+
+                            <article class="card property" data-desc="Sala comercial próxima à avenida principal, 45m²." data-link="https://wa.me/5511999999999?text=Tenho%20interesse%20no%20im%C3%B3vel%201002">
+                                <img src="https://r.mobirisesite.com/2267548/assets/images/photo-1600596542815-ffad4c1539a9.jpeg" alt="Sala comercial" />
+                                <div class="card-body">
+                                    <h3>Sala comercial</h3>
+                                    <p class="muted">Avenida Principal — Código: 1002</p>
+                                    <div class="price">R$ 220.000</div>
+                                    <div class="card-cta"><button type="button" class="btn btn-outline">Ver detalhes</button></div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="casas" role="tabpanel" aria-labelledby="tab-casas">
+                        <div class="card-grid">
+                            <article class="card property" data-desc="Casa com 3 quartos, quintal e garagem para 2 carros." data-link="https://wa.me/5511999999999?text=Tenho%20interesse%20no%20im%C3%B3vel%202001">
+                                <img src="https://r.mobirisesite.com/2267548/assets/images/photo-1600596542815-ffad4c1539a9.jpeg" alt="Casa familiar" />
+                                <div class="card-body">
+                                    <h3>Casa espaçosa</h3>
+                                    <p class="muted">Bairro Tranquilo — Código: 2001</p>
+                                    <div class="price">R$ 680.000</div>
+                                    <div class="card-cta"><button type="button" class="btn btn-outline">Ver detalhes</button></div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="apartamentos" role="tabpanel" aria-labelledby="tab-apartamentos">
+                        <div class="card-grid">
+                            <article class="card property" data-desc="Apartamento 2 dormitórios, varanda com vista, condomínio com lazer." data-link="https://wa.me/5511999999999?text=Tenho%20interesse%20no%20im%C3%B3vel%203001">
+                                <img src="https://r.mobirisesite.com/2267548/assets/images/photo-1600596542815-ffad4c1539a9.jpeg" alt="Apartamento moderno" />
+                                <div class="card-body">
+                                    <h3>Apartamento novo</h3>
+                                    <p class="muted">Condomínio Alto — Código: 3001</p>
+                                    <div class="price">R$ 420.000</div>
+                                    <div class="card-cta"><button type="button" class="btn btn-outline">Ver detalhes</button></div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="terrenos" role="tabpanel" aria-labelledby="tab-terrenos">
+                        <div class="card-grid">
+                            <article class="card property" data-desc="Terreno plano, 600m², documentação regular." data-link="https://wa.me/5511999999999?text=Tenho%20interesse%20no%20im%C3%B3vel%204001">
+                                <img src="https://r.mobirisesite.com/2267548/assets/images/photo-1600596542815-ffad4c1539a9.jpeg" alt="Terreno à venda" />
+                                <div class="card-body">
+                                    <h3>Terreno</h3>
+                                    <p class="muted">Zona Rural — Código: 4001</p>
+                                    <div class="price">R$ 150.000</div>
+                                    <div class="card-cta"><button type="button" class="btn btn-outline">Ver detalhes</button></div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Modal para detalhes do imóvel -->
+            <div id="property-modal" class="modal" role="dialog" aria-hidden="true" aria-labelledby="modal-title">
+                <div class="modal-backdrop" data-close="true"></div>
+                <div class="modal-panel" role="document">
+                    <button class="modal-close" aria-label="Fechar">×</button>
+                    <div class="modal-content">
+                        <img id="modal-image" src="" alt="" />
+                        <h3 id="modal-title">Título do imóvel</h3>
+                        <p id="modal-location" class="muted"></p>
+                        <div id="modal-price" class="price"></div>
+                        <p id="modal-desc">Descrição breve do imóvel.</p>
+                        <div style="margin-top:1rem;"><a id="modal-cta" class="btn btn-primary" href="#">Entrar em contato</a></div>
+                        <div id="modal-announcer" class="sr-only" aria-live="polite"></div>
+                    </div>
+                </div>
+            </div>
+
+            <section id="deixe-imovel" class="deixe-imovel container">
+                <h2>Deixe seu imóvel com a gente</h2>
+                <p class="lead">Preencha o formulário e nossa equipe entrará em contato.</p>
+                <a class="btn btn-black" href="#" role="button">Quero anunciar</a>
+            </section>
+
+            <footer class="site-footer">
+                <div class="container footer-grid">
+                    <div>
+                        <strong>Deise Imobiliária</strong>
+                        <div class="text-muted">© 2026 Deise Imobiliária</div>
+                    </div>
+                    <nav aria-label="Footer">
+                        <a href="#" class="muted-link">Termos</a>
+                        <a href="#" class="muted-link">Privacidade</a>
+                    </nav>
+                </div>
+            </footer>
+
+            <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
+                <div class="cookie-inner container">
+                    <div class="cookie-text">Usamos cookies para melhorar sua experiência. Ao continuar, você concorda com nossa política de privacidade.</div>
+                    <div class="cookie-actions">
+                        <button id="cookie-decline" class="btn btn-outline">Recusar</button>
+                        <button id="cookie-accept" class="btn btn-black">Aceitar</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
